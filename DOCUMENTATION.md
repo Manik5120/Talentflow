@@ -407,7 +407,5 @@ If I were to continue developing this, I'd add:
 
 But for a frontend-only demo, I think it covers the requirements pretty well.
 
----
 
-Built with ❤️ using React, TypeScript, and modern web technologies.
 
