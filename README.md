@@ -2,6 +2,8 @@
 
 A React-based hiring platform for managing jobs, candidates, and assessments. Built as a frontend-only application with local persistence using IndexedDB.
 
+🌐 **Live Demo:** [https://talentflow-topaz-seven.vercel.app/](https://talentflow-topaz-seven.vercel.app/)
+
 ## Features
 
 ### Jobs Management
